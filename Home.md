@@ -13,9 +13,7 @@ Q&A board는 질의 응답기능을 구현한 게시판입니다.
 4. 프로젝트의 설계 고민
 
 ##
-1. 프로젝트 기획서
+1. [프로젝트 기획서](https://github.com/JunHyeok96/QnA-board/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-2. 프로젝트 TODO
-
-3. 코딩 컨벤션 (google style)
+2. [프로젝트 TODO](https://github.com/JunHyeok96/QnA-board/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-TODO)
 
