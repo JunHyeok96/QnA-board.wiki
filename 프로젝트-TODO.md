@@ -55,6 +55,6 @@
   - [x] AWS S3 연동
   - [x] AWS CodeDeploy연동
   - [x] 배포 스크립트 작성
-  - [ ] 배포용 application.properties 작성
+  - [x] 배포용 application.properties 작성
   - [ ] Nginx 연동
   - [ ] docker 연동
