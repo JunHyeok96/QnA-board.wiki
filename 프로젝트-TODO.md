@@ -50,3 +50,4 @@
   - [x] AWS CodeDeploy연동
   - [x] 배포 스크립트 작성
   - [x] 배포용 application.properties 작성
+  - [x] 도메인 nginx연동
